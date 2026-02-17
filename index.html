@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مفاجأة لـ روني</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24"><path fill="%23ff99aa" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>');
+            background-repeat: repeat;
+            background-size: 50px 50px;
+            background-attachment: fixed;
+            background-color: #ffe6e6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+
+        .container {
+            background-color: pink;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+            border: 2px solid #ffcccc;
+        }
+
+        h1 { color: #d63384; font-size: 24px; }
+        p { line-height: 1.6; font-size: 18px; }
+
+        input[type="password"] {
+            padding: 10px;
+            width: 70%;
+            border: 2px solid #ffcccc;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background-color: #d63384;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        button:hover { background-color: #b32679; }
+
+        .page { display: none; }
+        .active { display: block; }
+
+        .romantic-box {
+            background-color: #ffcccc;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px dashed #d63384;
+            margin: 20px 0;
+        }
+
+        .next-btn-container {
+            text-align: center;
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        #kiss-emoji {
+            font-size: 50px;
+            display: none;
+            margin-top: 10px;
+        }
+        .caption {
+            color: #d63384;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 5px;
+            text-align: left;
+            padding-left: 10px;
+        }
+
+        .img-style {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-top: 15px;
+            border: 2px solid #d63384;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>روني(أميرتي❤)</h1>
+
+    <div id="login-page" class="page active">
+        <img src="STK-20251229-WA0060.webp" alt="ملصق" style="width: 100px; height: auto; display: block; margin: 0 auto 15px auto;">
+
+        <h3>أدخلي الباسورد يا قلبي ❤️</h3>
+        <input type="password" id="password" placeholder="أدخلي كلمة المرور">
+        <br>
+        <button onclick="checkPassword()">دخول</button>
+        <p id="error-msg" style="color:red; display:none;">الباسورد غلط، جربي تاني!</p>
+    </div>
+
+
+<div id="page1" class="page">
+    <div class="romantic-box">
+        <p>
+            روونتي الحلوة بحبك اكتر مما بتتخيلي ..انتي كل اشيائي الثمينة واغلى ما املك ،م بقدر اوصف ليكي شعوري وانتي بقربي ..ضحكتك ،ابتسامتك صوتك حنيتك بحبك بكل ما فيكي يا اميرتي الحلوة🥺❤🫂..
+        </p>
+        <img src="IMG-20260103-WA0009.jpg" alt="صورة" class="img-style">
+        <div class="caption">(5 سنة ومكملين❤🫂🌹)</div>
+
+    </div>
+    
+    <div class="next-btn-container">
+        <button onclick="showPage('page2')">لنذهب يا سكر 🫂❤</button>
+    </div>
+</div>
+
+<div id="page2" class="page">
+    <div class="romantic-box">
+        <p>
+            يا حبيبتي و روح قلبي، ضحكتك بتنور أيامي ووجودك بيخليني أحس بالسعادة ما في زيها، كل لحظة معاك بتفرّح قلبي وبتخليني أنسى كل التعب، صوتك لما يرن في اذني بحس الدنيا كلها حلاوة وفرحة، والله ما في يوم بمر من غير ما أفكر فيك وأحس بالدفء في قلبي، حياتي ليكي بس يا روحي وكل نبضة في قلبي بتقول بحبك أكتر وأكتر، يا أميرة قلبي ما في أي حاجة في الدنيا تساوي وجودك عندي🥺❤🫂🌹
+        </p>
+        <img src="Screenshot_20260112_224935.jpg" alt="صورة ثانية" class="img-style">
+        <div class="caption">(5 سنة ومكملين❤🫂🌹)</div>
+
+    </div>
+    
+    <div class="next-btn-container">
+        <button onclick="showPage('page1')" style="background-color: #ff99aa;">لنعد❤</button>
+        <button onclick="showPage('page3')">من هنا اميرتي ❤</button>
+    </div>
+</div>
+
+<div id="page3" class="page">
+    <div class="romantic-box">
+        <p>
+            ربنا يخليكي ليا وميحرمنيش منك أبداً بحبك يا روني🥺❤🫂
+        </p>
+        <img src="Screenshot_20260113_230140.jpg" alt="صورة ثالثة" class="img-style">
+        <div class="caption">(5 سنة ومكملين❤🫂🌹)</div>
+
+        <br><br>                
+        <button id="kiss-btn" onclick="showKiss()">خديلك بوسة 🌚</button>
+        <div id="kiss-emoji">😘</div>
+        <br>
+        <button onclick="showPage('page4')" style="margin-top: 15px; background-color: #6f42c1; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px;">بعض ذكرياتنا الجميلة❤</button>
+    </div>
+
+    <div class="next-btn-container">
+        <button onclick="showPage('page2')" style="background-color: #ff99aa;">لنعد❤</button>
+    </div>
+</div>
+
+<div id="page4" class="page">
+    <div class="romantic-box">
+        <h3 style="color: #d63384;">💕 فيديوهات ذكرياتنا 💕</h3>
+        
+        <video controls style="width: 100%; max-height: 200px; border-radius: 10px; margin-bottom: 10px;">
+            <source src="Video_2026_02_17_13_26_12.mp4" type="video/mp4">
+        </video>
+        <video controls style="width: 100%; max-height: 200px; border-radius: 10px; margin-bottom: 10px;">
+            <source src="video_20260217_114744_edit.mp4" type="video/mp4">
+        </video>
+        <video controls style="width: 100%; max-height: 200px; border-radius: 10px; margin-bottom: 10px;">
+            <source src="video_20260217_123904_edit.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="next-btn-container">
+        <button onclick="showPage('page3')" style="background-color: #ff99aa;">لنعد❤</button>
+        <div class="caption">(5 سنة ومكملين❤🫂🌹)</div>
+    </div>
+</div>
+
+</div> 
+<script>
+    function checkPassword() {
+        var password = document.getElementById("password").value;
+        if (password === "2005") {
+            showPage('page1');
+        } else {
+            document.getElementById("error-msg").style.display = "block";
+        }
+    }
+
+    function showPage(pageId) {
+        var pages = document.querySelectorAll('.page');
+        pages.forEach(function(page) {
+            page.classList.remove('active');
+        });
+        document.getElementById(pageId).classList.add('active');
+    }
+
+    function showKiss() {
+        document.getElementById("kiss-emoji").style.display = "block";
+        document.getElementById("kiss-btn").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
